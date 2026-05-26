@@ -1,0 +1,6 @@
+INFO User Login Success
+INFO Payment Started
+ERROR Database Connection Failed
+ERROR Payment Failed
+INFO Order Created
+ERROR Timeout Error
